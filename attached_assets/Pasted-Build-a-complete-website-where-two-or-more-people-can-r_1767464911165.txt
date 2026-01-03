@@ -1,0 +1,144 @@
+Build a complete website where two or more people can race (speedcubing race).
+Include all the features below:
+
+1. Lobby & Rooms
+
+Users can create or join race rooms.
+
+Each room must support 2+ players.
+
+Show player list, readiness, camera status, mic status, and scramble confirmation.
+
+2. Scramble System
+
+Generate one shared scramble for all players.
+
+Show a 2D scramble preview.
+
+Players must press “Confirm Scramble” to continue.
+
+Race cannot start until ALL players confirm.
+
+3. Inspection Timer (15s)
+
+When a player confirms the scramble:
+
+Inspection Rules
+
+A 15-second inspection timer starts automatically.
+
+If the player starts the solve after the timer reaches 16.00, give +2 penalty.
+
+If the player starts at 17.00 or later, give DNF (Do Not Finish).
+
+Start Controls
+
+Player can:
+
+Press space bar once → starts the solve timer.
+
+OR hold space bar → when released, timer starts (same as real stackmat simulation).
+
+Once the solve timer starts, the inspection timer stops.
+
+Stop Controls
+
+The solve timer stops only when the player clicks Stop with the mouse.
+
+Make sure the UI clearly shows:
+
+Inspection time
+
+Solve time
+
+Penalty applied (+2 or DNF)
+
+4. Solve Timer
+
+Starts using space bar only.
+
+Stops using a click button only.
+
+Broadcast solve times to all players in the room in real time.
+
+Automatically applies inspection penalties.
+
+5. Video & Audio
+
+Use WebRTC for live streaming.
+
+Features:
+
+Player camera windows in a grid layout.
+
+Camera on/off toggle
+
+Mic mute/unmute
+
+Speaker mute/unmute (like a real call)
+
+6. Anti-Cheat
+
+Cannot start until everybody confirms scramble.
+
+Video must be visible (unless turned off).
+
+Start only allowed using space bar.
+
+Stop only allowed using mouse click.
+
+Proper inspection rules (+2 / DNF).
+
+7. Backend
+
+Use:
+
+Node.js + Express
+
+WebSocket / Socket.io for real-time syncing
+
+Store room states (scramble, confirmations, times, penalties, participants).
+
+8. Frontend
+
+Should include:
+
+Home → Create Room / Join Room
+
+Room page:
+
+Video grid
+
+Shared scramble
+
+Confirm Scramble button
+
+Inspection timer
+
+Solve timer
+
+Space-bar listener for start
+
+Stop button
+
+Mic / Camera / Speaker controls
+
+Live leaderboard showing times + penalties
+
+9. After Race
+
+Show:
+
+Times
+
+Penalties
+
+Final ranking
+
+DNF where applicable
+
+“Rematch” button
+
+Build all required files:
+
+HTML, CSS, JS frontend, backend server, WebRTC connections, and WebSocket race syncing.
